@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'poppins', sans-serif;
+      background : #41cbbf ;
+    }
+  .navbar {
+    background-color: #283845;
+    padding: 10px 0;
+    text-align: center;
+  }
+
+  .navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .navbar ul li {
+    display: inline-block;
+    margin: 0 15px;
+  }
+
+  .navbar ul li a {
+    text-decoration: none;
+    color: #DEB841;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s;
+  }
+
+  .navbar ul li a:hover {
+    color: #ffffff;
+  }
+  h1 {
+    color : #DEB841 ;
+    background :#283845 ;
+  }
+  
+  .pic {
+    height : 70px;
+    width : 70px  ;
+    margin-left : 10px ;
+    border-radius : 50% ;
+    
+  }
+  
+  .card {
+    
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    background : #BDD5EA;
+    border-radius : 10px ; 
+    margin : 15px ;
+    padding : 10px 0px ;
+  }
+  .text {
+    margin-left : 10px ;
+    margin-top : 5px ;
+    color : #57b596 ;
+    
+   
+  }
+  h4 {
+    margin-left :15px ;
+    margin-bottom : 10px ;
+    margin-right : 10px ;
+  }
+  .card2{
+    
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    background : #BDD5EA;
+    border-radius : 10px ; 
+        margin : 15px ;
+    padding : 10px 0px ;
+  }
+  
+  .skill {
+    
+    color : #57b596 ;
+    margin-left : 10px ;
+  }
+  
+  .card3 {
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    background : #BDD5EA;
+    border-radius : 10px ; 
+        margin : 15px ;
+    padding : 5px 0px ;
+  }
+  h3 {
+    margin-left : 15px ;
+  }
+  .contact {
+    
+    color : #57b596 ;
+    margin-left : 10px ;
+  }
+  .card4 {
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    background : #BDD5EA;
+    border-radius : 10px ; 
+        margin : 15px ;
+    padding : 10px 0px ;
+  }
+  input {
+    padding : 17px 45px  ;
+    margin : 10px ;
+    border-radius : 15px ;
+    text-align : left ;
+    font-size : 17px ;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  }
+  .s {
+    padding : 17px 61px  ;
+    margin : 10px ;
+    border-radius : 15px ;
+    font-size : 17px ;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  }
+  .submit {
+    padding :17px 90px ;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  }
+  h2 {
+    text-align : center ;
+    color : #57b596
+  }
+  </style>
+
+  <title>It's me rifat</title>
+</head>
+<body>
+  <nav class="navbar">
+  <ul>
+    <li><a href="#about">About Me</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#inform">Inform Me</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <h1>Assalamualaikum</h1>
+  <img src="rifat.jpg" class="pic">
+  <div class="card" id="about" >
+    <h2 class="text">
+      About Me...
+    </h2>
+    <h4>HI , My name is MD Rifatul Islam . I am 13 year's old . I am in  class 7 . I love coding & programing . I have 3 Coding Language Html,Css And JavaScript . I can Create any website with html, Css and JavaScript. </h4>
+  </div>
+    <div class="card2" id="skills" >
+      <h2 class="skill" >Skills...</h2>
+      <h4 class="text2" >HTML.....................................................99.8%</h4>
+      <h4 class="text2" >CSS........................................................96.6%</h4>
+      <h4 class="text2" >JS...........................................................67.3%</h4>
+      </div>
+  <div class="card3" id="contact" >
+    <h2 class="contact">Contact...</h2>
+    <h3  >Email :  rifatcoder@gmail.com  </h3>
+    <h3  >Phone Number : +880 1731149165  </h3>
+    <h3  >Facebook ID : Md Rifatul Islam  </h3>
+    <h3  >Website : codewithrifat.com  </h3>
+  </div>
+  <div class="card4" id="inform" >
+          <h2>You need something ? </h2>
+    <form>
+
+    <input type="email" placeholder="Enter Your Email" required>
+     
+    <select class="s" required >
+      <option>What do you want to do?</option>
+      <option>E-commers Site</option>
+      <option>Portfolio</option>
+      <option>Personal blog</option>
+      <option>News</option> 
+      <option>Others</option>
+    </select>
+       <input class="submit" type="submit" value="Submit Information">
+    </form>
+  </div>
+<footer style="text-align:center; padding:20px; background:#222c42; color :white;">
+  &copy; <span id="year"></span> Rifat Bhai YT . All rights reserved.
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</nav>
+</body>
+</html>
+
+
